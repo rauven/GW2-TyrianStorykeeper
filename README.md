@@ -1,4 +1,4 @@
-# Tyrian Storykeeper
+<h1><img src="storykeeper-logo.png" width="64" height="64" align="absmiddle" alt=""> Tyrian Storykeeper</h1>
 
 Tyrian Storykeeper is a Guild Wars 2 addon for GM-led roleplay. A GM can leave a journal on a tavern table, place an NPC by the door, and decide when each appears. Players in the session can open the journal in the world, inspect a clue, or click the NPC to read their bio. Edits the GM makes during play show up for the group.
 
@@ -7,7 +7,7 @@ Tyrian Storykeeper is a Guild Wars 2 addon for GM-led roleplay. A GM can leave a
 ## Installation
 
 1. [Download TyrianStorykeeper.dll](https://github.com/rauven/GW2-TyrianStorykeeper/releases/latest/download/TyrianStorykeeper.dll) and put it in your `Guild Wars 2/addons/` folder.
-2. Load **Tyrian Storykeeper** in Nexus. Click the book icon in Quick Access or press **Ctrl+Shift+H** to open it.
+2. Load **Tyrian Storykeeper** in Nexus. Click the book and quill in Quick Access or press **Ctrl+Shift+H** to open it.
 
 Nexus handles future updates. You can also find each version on the [releases page](https://github.com/rauven/GW2-TyrianStorykeeper/releases).
 
