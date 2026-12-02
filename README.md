@@ -2,7 +2,7 @@
 
 Tyrian Storykeeper is a Guild Wars 2 addon for GM-led roleplay. A GM can leave a journal on a tavern table, place an NPC by the door, and decide when each appears. Players in the session can open the journal in the world, inspect a clue, or click the NPC to read their bio. Edits the GM makes during play show up for the group.
 
-![A player's view of The Missing Gear, with markers in the tavern and the story open on the right](screenshots/08-player-story-view.png)
+![A wooden Danger sign outside a doorway in Divinity's Reach, with its lettering open in the marker editor](screenshots/marker-sign.jpg)
 
 ## Installation
 
