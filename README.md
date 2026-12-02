@@ -17,6 +17,14 @@ Open **Session** and paste the GM's invitation link. Joining shares your active 
 
 If the story conflicts with a copy you already have, you can accept the GM's version or leave before the addon applies it. Once you've joined, the GM's changes arrive automatically.
 
+## Recommended addons for Storykeeper
+
+Each player can choose which of these optional features to use.
+
+- **Good Render** lets walls, terrain, and characters hide story markers and NPC icons.
+- **Events: Chat** lets you accept story invitations from party chat and record roleplay conversations.
+- **RealTime API** fills in the Account field in your current character's bio.
+
 ## Host a session
 
 Only the GM needs **cloudflared**. It connects your players to the session so they can see NPCs and markers as you place, edit, or reveal them.
