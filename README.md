@@ -37,6 +37,8 @@ Players keep a copy of the story when they leave. That copy includes hidden cast
 
 ## Inside a session
 
+To place a prop, open **Markers → Marker details → Appearance → 3D object**. Choose a preset, then drag the arrows to move it or use the rotation rings to turn it. Ground signs and wall signs have a **Text on sign** section for lettering. Everyone in the session needs version 0.17.27 or later to see the full set of props.
+
 The screenshots follow *The Missing Gear* from the GM's story editor to the forgotten journal the players find in the tavern.
 
 <details>
