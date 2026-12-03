@@ -21,9 +21,20 @@ If the story conflicts with a copy you already have, you can accept the GM's ver
 
 Each player can choose which of these optional features to use.
 
-- **Good Render** lets walls, terrain, and characters hide story markers and NPC icons.
+- **Good Render** lets walls, terrain, and characters hide story markers and NPC icons. It also draws markers behind game menus.
 - **Events: Chat** lets you accept story invitations from party chat and record roleplay conversations.
-- **RealTime API** fills in the Account field in your current character's bio.
+- **RealTime API** gives markers more precise camera positioning and fills in the Account field in your current character's bio.
+
+<details>
+<summary>See the same marker with Good Render on and off</summary>
+
+Look at the bull's legs. With Good Render enabled, the leaves cover them. With it turned off, the whole bull is drawn over the plants and the player.
+
+| Good Render on | Good Render off |
+| --- | --- |
+| ![Leaves and the player obscure part of the bull marker](screenshots/markers/good-render-enabled.png) | ![The bull marker appears in front of the leaves and overlaps the player](screenshots/markers/good-render-disabled.png) |
+
+</details>
 
 ## Host a session
 
@@ -35,9 +46,52 @@ Only the GM needs **cloudflared**. It connects your players to the session so th
 
 Players keep a copy of the story when they leave. That copy includes hidden cast members and markers, so keep anything you want to stay private in **GM notes**.
 
-## Inside a session
+## 2D and 3D markers
 
-To place a prop, open **Markers → Marker details → Appearance → 3D object**. Choose a preset, then drag the arrows to move it or use the rotation rings to turn it. Ground signs and wall signs have a **Text on sign** section for lettering. Everyone in the session needs version 0.17.27 or later to see the full set of props.
+A 2D marker can turn to face the camera or stay fixed to a wall. Use a stock icon or import your own PNG. For a solid prop, open **Markers → Marker details → Appearance → 3D object** and pick a model. Everyone in the session needs 0.17.27 or later for the full set.
+
+| A warning for Kuunavang's visitors | A pet rock with a proper name |
+| --- | --- |
+| ![A wooden “Do not feed the animals” sign in front of Kuunavang](screenshots/markers/3d-kuunavang-sign.png) | ![The Pet Rock marker card introduces Reginald Archibald Pemberton III](screenshots/markers/3d-pet-rock.png) |
+
+<details>
+<summary>2D markers · Face the camera, set an angle, or use your own image</summary>
+
+Leave **Face camera** checked for a symbol players can read from any direction. Turn it off to rotate the image into place.
+
+| Facing the camera | Fixed at an angle |
+| --- | --- |
+| ![A compass rose faces the viewer beside the marker editor](screenshots/markers/2d-face-camera.png) | ![Rotation rings around the same compass rose in fixed mode](screenshots/markers/2d-fixed-angle.png) |
+
+![A custom ghost image placed on the steps, with its PNG selected in the editor](screenshots/markers/2d-custom-image.png)
+
+</details>
+
+<details>
+<summary>3D props · Choose a model, move it, and turn it</summary>
+
+Drag a colored arrow to move along one axis, or drag the hand to move freely. Adjust **Size** to fit the scene. Under **Position**, choose **Rotate** and drag a ring to turn the prop.
+
+![The 3D preset picker lists a chest, shack, crate, table, bedroll, ground sign, wall sign, rock, door, window, and mannequin](screenshots/markers/3d-preset-picker.png)
+
+| Moving and sizing a crate | Rotating a prop |
+| --- | --- |
+| ![A crate beside the player with its placement arrows visible](screenshots/markers/3d-crate-placement.png) | ![Red, green, and blue rotation rings around a selected prop](screenshots/markers/3d-rotation.png) |
+
+</details>
+
+<details>
+<summary>Ground and wall signs · Write on the board</summary>
+
+Open **Text on sign** to choose a font, color, and alignment. Press Enter for a new line. **Center on sign** centers the whole message on the board.
+
+| Lettering in the editor | The sign in the scene |
+| --- | --- |
+| ![Green script on a wooden sign beside its font and position controls](screenshots/markers/3d-sign-lettering.png) | ![A wooden sign hangs in front of a glowing green NPC](screenshots/markers/3d-claim-sign.png) |
+
+</details>
+
+## Inside a session
 
 The screenshots follow *The Missing Gear* from the GM's story editor to the forgotten journal the players find in the tavern.
 
