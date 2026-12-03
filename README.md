@@ -145,4 +145,4 @@ Save a discovery to your journal and link it to a story or character. With the o
 
 ## Contact
 
-Built by Rauven. For help, whisper or mail **Rauven.3847** in game.
+Built by Rauven. For help, message **rubfer1988** on Discord.
