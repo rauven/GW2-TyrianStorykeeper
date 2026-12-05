@@ -48,7 +48,7 @@ Players keep a copy of the story when they leave. That copy includes hidden cast
 
 ## 2D and 3D markers
 
-A 2D marker can turn to face the camera or stay fixed to a wall. Use a stock icon or import your own PNG. For a solid prop, open **Markers → Marker details → Appearance → 3D object** and pick a model. Everyone in the session needs 0.17.27 or later for the full set.
+A 2D marker can turn to face the camera or stay fixed to a wall. Use a stock icon or import your own PNG or JPEG. For a solid prop, open **Markers → Marker details → Appearance → 3D object** and pick a model. Everyone in the session needs 0.17.27 or later for the full set.
 
 | A warning for Kuunavang's visitors | A pet rock with a proper name |
 | --- | --- |
@@ -63,7 +63,7 @@ Leave **Face camera** checked for a symbol players can read from any direction. 
 | --- | --- |
 | ![A compass rose faces the viewer beside the marker editor](screenshots/markers/2d-face-camera.png) | ![Rotation rings around the same compass rose in fixed mode](screenshots/markers/2d-fixed-angle.png) |
 
-![A custom ghost image placed on the steps, with its PNG selected in the editor](screenshots/markers/2d-custom-image.png)
+![A custom ghost image placed on the steps, with its image selected in the editor](screenshots/markers/2d-custom-image.png)
 
 </details>
 
